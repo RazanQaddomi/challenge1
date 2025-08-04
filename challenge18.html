@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Challenge 18</title>
+</head>
+<body>
+  <script>
+    const book = {
+     title: "Design of Everyday Things",
+      author: "Don Norman",
+      pages: 368,
+      description: function() {
+        console.log(`${this.title} by ${this.author}, ${this.pages} pages.`);
+      }
+    };
+
+    book.description();
+  </script>
+</body>
+</html>
